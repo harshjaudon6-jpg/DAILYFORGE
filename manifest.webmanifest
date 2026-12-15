@@ -1,0 +1,17 @@
+{
+  "name": "DAYFORGE \u2014 Personal Discipline OS",
+  "short_name": "DAYFORGE",
+  "description": "Build discipline. Track progress. Become your strongest self.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d120f",
+  "theme_color": "#101713",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
